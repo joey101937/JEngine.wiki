@@ -3,7 +3,6 @@ The following code is an example implementation of the InputHandler class. This 
 ```
 /**
  * Basic InputHandler class that allows the camera to be moved with WASD
- * @author joey101937 <g.uydude@yahoo.com>
  */
 public class InputForWASD extends InputHandler{
  
